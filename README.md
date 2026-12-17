@@ -63,7 +63,7 @@ arch-hyprland-setup/
 │   ├── Pictures/Backgrounds/   (wallpaper + lock screen)
 │   └── .config/
 │       ├── hypr/               hyprland.lua, hyprlock, hypridle, hyprpaper, xdph
-│       ├── waybar/  rofi/  dunst/  kitty/  fastfetch/  btop/
+│       ├── waybar/  rofi/  dunst/  kitty/  fastfetch/
 │       └── mimeapps.list  user-dirs.dirs
 ├── root/                       →  /root/
 │   ├── .p10k.zsh
