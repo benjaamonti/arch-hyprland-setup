@@ -15,6 +15,6 @@ configuration {
     font:                "CaskaydiaMono Nerd Font 12";
 }
 
-//@theme "$HOME/.config/rofi/catppuccin-mocha.rasi"
+//@theme "~/.config/rofi/catppuccin-mocha.rasi"
 
 @theme "/usr/share/rofi/themes/arthur.rasi"

@@ -59,7 +59,6 @@ arch-hyprland-setup/
 ├── setup.sh
 ├── home/user/                 →  /home/<user>/
 │   ├── .zshrc  .p10k.zsh
-│   ├── .local/bin/auto-share-picker
 │   ├── Pictures/Backgrounds/   (wallpaper + lock screen)
 │   └── .config/
 │       ├── hypr/               hyprland.lua, hyprlock, hypridle, hyprpaper, xdph
@@ -67,7 +66,9 @@ arch-hyprland-setup/
 ├── root/                       →  /root/
 │   ├── .p10k.zsh
 │   └── .config/fastfetch/      fire-colored logo for root (big + mini)
-├── usr/share/zsh-sudo/         →  /usr/share/zsh-sudo/   (Esc Esc adds sudo)
+├── usr/                        →  /usr/
+│   ├── share/zsh-sudo/         sudo plugin (Esc Esc adds sudo)
+│   └── local/bin/auto-share-picker   screen-share picker (xdph)
 ├── etc/                        →  /etc/
 │   ├── sddm.conf.d/theme.conf
 │   ├── NetworkManager/conf.d/wifi-backend.conf
@@ -75,7 +76,7 @@ arch-hyprland-setup/
 └── nvidia/etc/modprobe.d/      →  /etc/modprobe.d/   (only if NVIDIA is chosen)
 ```
 
-> Some configs (hyprpaper, hyprlock, xdph) use absolute `$HOME/...` paths, so the user should be called `user`.
+> No config uses absolute home paths (`~` / `$HOME` everywhere), so it works for any username.
 
 ---
 

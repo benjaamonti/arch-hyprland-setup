@@ -138,11 +138,11 @@
 }
 
 #idle_inhibitor.activated {
-  background-image: url("$HOME/.config/waybar/coffeeicons/my-caffeine-on-symbolic.svg");
+  background-image: url("coffeeicons/my-caffeine-on-symbolic.svg");
 }
 
 #idle_inhibitor.deactivated {
-  background-image: url("$HOME/.config/waybar/coffeeicons/my-caffeine-off-symbolic.svg");
+  background-image: url("coffeeicons/my-caffeine-off-symbolic.svg");
 }
 
 /* --- Waybar Tray Menus --- */
