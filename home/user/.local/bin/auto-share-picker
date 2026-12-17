@@ -1,0 +1,18 @@
+#!/bin/sh
+
+# ██████╗ ███████╗███╗   ██╗██╗  ██╗
+# ██╔══██╗██╔════╝████╗  ██║╚██╗██╔╝
+# ██████╔╝█████╗  ██╔██╗ ██║ ╚███╔╝
+# ██╔══██╗██╔══╝  ██║╚██╗██║ ██╔██╗
+# ██████╔╝███████╗██║ ╚████║██╔╝ ██╗
+# ╚═════╝ ╚══════╝╚═╝  ╚═══╝╚═╝  ╚═╝
+
+LOG=/tmp/auto-share-picker.log
+echo "--- $(date) called" >> "$LOG"
+if pgrep -x weylus >/dev/null; then
+    echo "weylus found, auto-selecting" >> "$LOG"
+    echo "[SELECTION]/screen:HDMI-A-1"
+else
+    echo "weylus NOT found, running normal picker" >> "$LOG"
+    exec hyprland-share-picker
+fi

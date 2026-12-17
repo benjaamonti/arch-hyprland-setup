@@ -1,0 +1,102 @@
+/*
+██████╗ ███████╗███╗   ██╗██╗  ██╗
+██╔══██╗██╔════╝████╗  ██║╚██╗██╔╝
+██████╔╝█████╗  ██╔██╗ ██║ ╚███╔╝
+██╔══██╗██╔══╝  ██║╚██╗██║ ██╔██╗
+██████╔╝███████╗██║ ╚████║██╔╝ ██╗
+╚═════╝ ╚══════╝╚═╝  ╚═══╝╚═╝  ╚═╝
+*/
+
+/*****----- Configuration -----*****/
+configuration {
+    show-icons: false;
+}
+
+/*****----- Global Properties -----*****/
+* {
+    font: "Iosevka Nerd Font 12";
+    background: #11111b;
+    foreground: #cdd6f4;
+    selected: #cba6f7;
+    active: #f5e0dc;
+    urgent: #f38ba8;
+
+    /* Global inheritance */
+    background-color: transparent;
+    text-color: @foreground;
+}
+
+/*****----- Main Window -----*****/
+window {
+    transparency: "real";
+    location: center;
+    anchor: center;
+    fullscreen: false;
+    width: 200px;
+    border: 2px solid;
+    border-radius: 8px;
+    border-color: @selected;
+    background-color: @background;
+}
+
+/*****----- Main Box -----*****/
+mainbox {
+    enabled: true;
+    spacing: 12px;
+    margin: 0px;
+    padding: 15px;
+    background-color: transparent;
+    
+    /* THIS IS THE CRITICAL LINE: It tells Rofi to draw the prompt, message, and options */
+    children: ["message", "listview" ];
+}
+
+
+/*****----- Message Box (The Question) -----*****/
+message {
+    enabled: true;
+    margin: 0px;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+textbox {
+    background-color: transparent;
+    text-color: #e6e6fa; 
+    horizontal-align: 0.5; 
+}
+
+/*****----- Listview (Yes / No) -----*****/
+listview {
+    enabled: true;
+    columns: 1;
+    lines: 2;
+    cycle: true;
+    dynamic: true;
+    scrollbar: false;
+    layout: vertical;
+    spacing: 10px;
+    background-color: transparent;
+}
+
+/*****----- Elements -----*****/
+element {
+    enabled: true;
+    padding: 10px;
+    border-radius: 4px;
+    background-color: #313244;
+    cursor: pointer;
+}
+
+element-text {
+    font: "Iosevka Nerd Font 12";
+    background-color: transparent;
+    text-color: inherit;
+    cursor: inherit;
+    horizontal-align: 0.5; /* Centers the Yes/No text */
+}
+
+element selected.normal {
+    background-color: #cba6f7;
+    text-color: #11111b;
+}

@@ -1,0 +1,210 @@
+/*
+██████╗ ███████╗███╗   ██╗██╗  ██╗
+██╔══██╗██╔════╝████╗  ██║╚██╗██╔╝
+██████╔╝█████╗  ██╔██╗ ██║ ╚███╔╝
+██╔══██╗██╔══╝  ██║╚██╗██║ ██╔██╗
+██████╔╝███████╗██║ ╚████║██╔╝ ██╗
+╚═════╝ ╚══════╝╚═╝  ╚═══╝╚═╝  ╚═╝
+*/
+
+* {
+  transition: none;
+  box-shadow: none;
+  font-family: "FiraCode Nerd";
+  font-size: 12.5px;
+}
+
+#waybar {
+  color: #FFFFFF;
+  margin-top: 0px;
+  background: rgba(52,45,113,0.5);
+  border-radius: 12px;
+  border: 0px solid #C5CBE1;
+}
+
+#workspaces {
+  margin: 0 3px;
+  color: #FFFFFF;
+}
+
+#workspaces button {
+  margin: 3px 0;
+  padding: 0 4px;
+  color: #FFFFFF;
+}
+
+#workspaces button.visible {
+}
+
+#workspaces button.focused {
+  border-radius: 10px;
+  background-color: rgba(177,156,217,0.4);
+  border: 1px solid #B19CD9;
+}
+
+#workspaces button.urgent {
+  border-radius: 10px;
+}
+
+#workspaces button.urgent * {
+  color: rgba(246,71,71,0.8);
+}
+
+#tray {
+  margin: 3px 2px;
+  border-radius: 12px;
+  background-color: rgba(0,0,0,0.4);
+}
+
+#tray * {
+  padding: 0 6px;
+  border-left: 1px solid black;
+}
+
+#tray *:first-child {
+  border-left: none;
+}
+
+#mode, #battery, #cpu, #disk, #memory, #network, #pulseaudio, #idle_inhibitor, #backlight, #mpd, #clock, #temperature {
+  margin: 4px 2px;
+  padding: 0 6px;
+  border-radius: 20px;
+  min-width: 10px;
+  background-color: transparent;
+}
+
+#clock {
+  margin: 4px 2px;
+}
+
+#mpd *{
+  min-width: 10px;
+  font-size: 11px;
+  font-family: JetBrainsMono;
+}
+
+#custom-power{
+  margin: 4px 5px 4px 1px;
+  padding: 0 6px 0 3px;
+  background-color: #B19CD9;
+  border-radius: 10px;
+  min-width: 15px;
+}
+
+#custom-audio_output {
+    font-size: 18px; 
+    margin: 4px 5px 4px 1px;
+    padding: 0 5px;
+  
+}
+
+#custom-jellyfin {
+    font-size: 12px; 
+    margin: 4px 2px;
+}
+
+#custom-stopwatch {
+  margin: 4px 2px;
+  padding: 0 6px;
+  border-radius: 20px;
+}
+
+#mpris {
+    font-size: 12.5px; 
+    margin: 3px 4px;
+}
+
+#custom-launcher{
+  margin: 4px 1px 4px 5px;
+  padding: 0 6px;
+  background-color: #B19CD9;
+  border-radius: 10px;
+  min-width: 15px;
+}
+
+#temperature.critical {
+  color: #800020;
+}
+
+/* --- Custom SVG Idle Inhibitor --- */
+
+#idle_inhibitor {
+  /* Forces a square canvas for the SVG to draw on */
+  min-width: 16px; 
+  min-height: 16px; 
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 14px; /* Slightly smaller than the container to prevent clipping */
+}
+
+#idle_inhibitor.activated {
+  background-image: url("$HOME/.config/waybar/coffeeicons/my-caffeine-on-symbolic.svg");
+}
+
+#idle_inhibitor.deactivated {
+  background-image: url("$HOME/.config/waybar/coffeeicons/my-caffeine-off-symbolic.svg");
+}
+
+/* --- Waybar Tray Menus --- */
+
+#tray menu {
+    background-color: #FFFFFF;
+    background-image: none;
+    color: #000000;
+    border: 1px solid #C5CBE1;
+    border-radius: 8px;
+    padding: 4px 0px; 
+    box-shadow: none;
+    outline: none; 
+}
+
+#tray menuitem {
+    color: #000000;
+    padding: 4px 10px 4px 5px;
+    border: none;
+    outline: none; /* Add this! */
+    box-shadow: none;
+}
+
+#tray menuitem:hover {
+    background-color: #B19CD9;
+    color: #FFFFFF;
+    border: none; 
+}
+
+#tray menuitem image,
+#tray menuitem check,
+#tray menuitem radio {
+    min-width: 0px;
+    min-height: 0px;
+    margin: 0px;
+    padding: 0px;
+}
+
+#tray menuitem box,
+#tray menuitem label {
+    border: none;
+    box-shadow: none;
+    padding: 0px;
+}
+
+
+#tray menu separator {
+    min-height: 1px;
+    background-color: #C5CBE1;
+    margin: 4px 0px;
+    padding: 0px;
+    border: none;
+    box-shadow: none;
+}
+
+window#waybar.popup,
+window.popup,
+menu scrolledwindow {
+	border: none;
+    box-shadow: none;
+    outline: none;
+    background: transparent;
+    margin: 0px;
+    padding: 0px;
+}

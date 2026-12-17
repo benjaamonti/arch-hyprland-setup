@@ -1,0 +1,20 @@
+/*
+██████╗ ███████╗███╗   ██╗██╗  ██╗
+██╔══██╗██╔════╝████╗  ██║╚██╗██╔╝
+██████╔╝█████╗  ██╔██╗ ██║ ╚███╔╝
+██╔══██╗██╔══╝  ██║╚██╗██║ ██╔██╗
+██████╔╝███████╗██║ ╚████║██╔╝ ██╗
+╚═════╝ ╚══════╝╚═╝  ╚═══╝╚═╝  ╚═╝
+*/
+
+configuration {
+    modi:                "drun,run,window";
+    show-icons:          true;
+    icon-theme:          "Papirus-Dark";
+    drun-display-format: "{name}";
+    font:                "CaskaydiaMono Nerd Font 12";
+}
+
+//@theme "$HOME/.config/rofi/catppuccin-mocha.rasi"
+
+@theme "/usr/share/rofi/themes/arthur.rasi"
