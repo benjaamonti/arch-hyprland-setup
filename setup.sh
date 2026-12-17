@@ -136,8 +136,6 @@ PACKAGES_AUR=(
     zsh-theme-powerlevel10k-git
     sddm-astronaut-theme
     clipvault
-    input-remapper
-    logiops
     wlogout
     mpris-ctl
     hardcode-tray
@@ -173,7 +171,6 @@ SERVICES=(
     bluetooth
     cups
     docker
-    input-remapper
     fstrim.timer
 )
 

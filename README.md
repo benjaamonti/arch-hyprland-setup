@@ -40,13 +40,13 @@ sudo ./setup.sh -y
 5. **Installs pacman packages**: Hyprland stack, PipeWire, Bluetooth, printing, CLI tools, Nerd Fonts, apps, dev tools and LaTeX. See `PACKAGES_INSTALL` in `setup.sh`.
    - Laptop (battery detected): `power-profiles-daemon`.
    - NVIDIA (optional, asks first; the default follows GPU detection): `nvidia-open-dkms`, headers for each installed kernel, CUDA, cuDNN, `nvidia-container-toolkit`, the NVIDIA suspend services and the `modprobe.d` options in `nvidia/`.
-6. **Installs yay** and the AUR packages (`PACKAGES_AUR`): Powerlevel10k, `sddm-astronaut-theme`, `clipvault`, `input-remapper`, `logiops`, Brave, VS Code, Vesktop...
+6. **Installs yay** and the AUR packages (`PACKAGES_AUR`): Powerlevel10k, `sddm-astronaut-theme`, `clipvault`, Brave, VS Code, Vesktop...
 7. **Hides** terminal-only launchers (btop, micro...) from the app menu.
 8. **Installs Flatpak apps** (optional): Flatseal, Chrome, Weylus, Gear Lever, Iotas, LibreOffice, Refine.
 9. **Configures zsh** as the default shell for the user and root, root shares the user's `.zshrc`.
 10. **Deploys config files**: the repo mirrors the real filesystem (see below).
 11. **SDDM theme**: copies `sddm-astronaut-theme` to `sddm-astronaut-custom` with the *pixel_sakura* variant.
-12. **Enables services**: sddm, NetworkManager (iwd backend), bluetooth, cups, docker, input-remapper, fstrim.timer. Adds the user to the `docker` and `input` groups.
+12. **Enables services**: sddm, NetworkManager (iwd backend), bluetooth, cups, docker, fstrim.timer. Adds the user to the `docker` and `input` groups.
 
 The bootloader, kernel and microcode are left as the installer set them up.
 
