@@ -66,7 +66,7 @@ arch-hyprland-setup/
 │       └── waybar/  rofi/  dunst/  kitty/  fastfetch/
 ├── root/                       →  /root/
 │   ├── .p10k.zsh
-│   └── .config/fastfetch/      mini.jsonc + bx-mini.txt (mini logo)
+│   └── .config/fastfetch/      fire-colored logo for root (big + mini)
 ├── usr/share/zsh-sudo/         →  /usr/share/zsh-sudo/   (Esc Esc adds sudo)
 ├── etc/                        →  /etc/
 │   ├── sddm.conf.d/theme.conf
