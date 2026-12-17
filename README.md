@@ -63,8 +63,7 @@ arch-hyprland-setup/
 │   ├── Pictures/Backgrounds/   (wallpaper + lock screen)
 │   └── .config/
 │       ├── hypr/               hyprland.lua, hyprlock, hypridle, hyprpaper, xdph
-│       ├── waybar/  rofi/  dunst/  kitty/  fastfetch/
-│       └── mimeapps.list  user-dirs.dirs
+│       └── waybar/  rofi/  dunst/  kitty/  fastfetch/
 ├── root/                       →  /root/
 │   ├── .p10k.zsh
 │   └── .config/fastfetch/      mini.jsonc + bx-mini.txt (mini logo)
