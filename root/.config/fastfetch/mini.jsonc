@@ -11,7 +11,7 @@
         "type": "file-raw", // truecolor pixel art, colors are baked into the file
         "source": "~/.config/fastfetch/bx-fire-mini.txt",
         "width": 19,
-        "height": 9
+        "height": 8
     },
     "display": {
         "separator": "  ",
