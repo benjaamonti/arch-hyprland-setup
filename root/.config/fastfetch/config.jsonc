@@ -7,6 +7,9 @@
 
 {
   "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "general": {
+    "dsForceDrm": true // root can't open the user's X/Wayland display: read monitors from DRM
+  },
   // "logo": {
   //     "type": "iterm",
   //     "source": "~/Desktop/apple1.png",
