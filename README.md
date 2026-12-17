@@ -57,7 +57,7 @@ The bootloader, kernel and microcode are left as the installer set them up.
 ```
 arch-hyprland-setup/
 ├── setup.sh
-├── home/user/                 →  /home/<user>/
+├── home/user/                  →  /home/<user>/
 │   ├── .zshrc  .p10k.zsh
 │   ├── Pictures/Backgrounds/   (wallpaper + lock screen)
 │   └── .config/

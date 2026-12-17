@@ -176,7 +176,7 @@ SERVICES=(
 
 # ── Mirror directories ────────────────────────────────────────────────────────
 # The project folder structure mirrors the real filesystem.
-#   home/user/  →  /home/<user>/
+#   home/user/   →  /home/<user>/
 #   root/        →  /root/
 #   usr/         →  /usr/
 #   etc/         →  /etc/
